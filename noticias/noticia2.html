@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonten Noticias</title>
+    <link rel="shortcut icon" href="/imagenes/icono.ico" type="image/x-icon">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0a0a0a;
+            color: #fff;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        a {
+            color: #8b00ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #ffd700;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #8b00ff;
+            font-size: 2rem;
+        }
+
+        header p {
+            color: #ffd700;
+            margin-top: 5px;
+            font-size: 1rem;
+        }
+
+        .news-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #1a001a;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .news-image {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .news-title {
+            color: #ffd700;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .news-meta {
+            color: #ccc;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .news-content p {
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .news-content b {
+            font-weight: bold;
+        }
+
+        .news-content i {
+            font-style: italic;
+        }
+
+        .news-content ul, .news-content ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .news-content li {
+            margin-bottom: 5px;
+        }
+
+        .news-content blockquote {
+            border-left: 3px solid #8b00ff;
+            padding-left: 10px;
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+
+        .btn-back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 8px 15px;
+            background-color: #8b00ff;
+            color: #fff;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+
+        .btn-back:hover {
+            background-color: #ffd700;
+            color: #0a0a0a;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BontenNEWS</h1>
+        <p>Real Pixel News</p>
+    </header>
+
+    <div class="news-container">
+        <!-- Valve y sus -->
+        <img src="https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmhaq6w6gk16z07ob63zrqodj" alt="CSGO" class="news-image"> 
+
+        <!-- Título de la noticia -->
+         <h2 class="news-title">nueva temporada, personajes nuevos han aparecido en el battle royale.</h2> 
+
+        <!-- Autor y fecha -->
+         <p class="news-meta">Por KaliKo • 02/11/25</p> 
+
+        <div class="news-content">
+            <!-- Párrafo normal -->
+            <p>EpicGames actualizo su juego nuevamente, Trayendo a los jugadores nuevos personajes para utilizar en el pase de batalla.</p> 
+
+            <!-- Negrita -->
+        <p><b>FORTNITE actualiza su temporada una vez mas</b> Con esta nueva temporada, personajes nuevos han aparecido en el battle royale.</p>
+        <p>Los personajes mas reconocidos son:<b></b> Homero simpson, Bart Simpson, Marge Simpson, Lisa Simpson y Ned Flanders</p>
+
+            <!-- Cursiva -->
+            <b>DESCRIPCION DE LA PAGINA</b>
+            <p><i>Lanzaos desde el autobús de batalla a... ¿Springfield? La isla de Springfield, de 80 jugadores, es una experiencia trepidante y clásica de Battle Royale ideada por los artífices de Los Simpson. Llueven rosquillas gigantes y las calles están repletas de clones furibundos, pero tranquilos, que Homer Simpson se ocupa de todo. En Delulu encontraréis nuevas armas de Los Simpson durante la temporada: ¡preparaos para un mes lleno de chistes, artilugios y cortos animados de Los Simpson!</i></p> 
+
+            <!-- Enlace -->
+            <p>Visita <a href="https://www.fortnite.com/news/fortnite-simpsons-drop-into-springfield-in-br-and-delulu?lang=es-ES">este enlace</a> y mira el juego en su tienda</p> 
+
+            <!-- Lista no ordenada -->
+            <!-- 
+            <ul>
+                <li>Elemento de lista 1</li>
+                <li>Elemento de lista 2</li>
+                <li>Elemento de lista 3</li>
+            </ul>
+            -->
+
+            <!-- Lista ordenada -->
+            <!-- 
+            <ol>
+                <li>Paso 1</li>
+                <li>Paso 2</li>
+                <li>Paso 3</li>
+            </ol>
+            -->
+
+            <!-- Cita -->
+            <!-- <blockquote>“Cita destacada o comentario importante de la noticia.”</blockquote> -->
+        </div>
+
+        <!-- Botón para volver al listado -->
+        <a href="../gaming.html" class="btn-back">Volver a Gaming</a> 
+    </div>
+
+</body>
+</html>
